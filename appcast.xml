@@ -3,6 +3,6 @@
     <channel>
         <title>VoxHat</title>
         <link>https://voxhat.com/download/</link>
-        <description>Installer distribution is temporarily paused. Existing customers can continue using their installed copy and can still claim or verify their license. See https://voxhat.com/download/ for current status.</description>
+        <description>VoxHat update feed. New versions appear here after release signing.</description>
     </channel>
 </rss>
