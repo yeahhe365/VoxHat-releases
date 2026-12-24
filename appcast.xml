@@ -2,7 +2,14 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>VoxHat</title>
-        <link>https://voxhat.com/download/</link>
-        <description>VoxHat update feed. New versions appear here after release signing.</description>
+        <item>
+            <title>0.9.8</title>
+            <pubDate>Fri, 25 Dec 2026 00:01:26 +0800</pubDate>
+            <sparkle:version>98</sparkle:version>
+            <sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/yeahhe365/VoxHat-releases/releases/download/v0.9.8/VoxHat-0.9.8.dmg" length="161630886" type="application/octet-stream" sparkle:edSignature="+mLLjSb6pSZnOSqf+ws6rPXgAr1IDQDYIcbLmHRbHejxIwCD0dq7Uu8Rl/+ioKgif32TPXRRDP4QTwW/ObGpBg=="/>
+        </item>
     </channel>
 </rss>
