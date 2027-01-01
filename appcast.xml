@@ -3,13 +3,20 @@
     <channel>
         <title>VoxHat</title>
         <item>
-            <title>0.9.8</title>
-            <pubDate>Fri, 25 Dec 2026 00:01:26 +0800</pubDate>
-            <sparkle:version>98</sparkle:version>
-            <sparkle:shortVersionString>0.9.8</sparkle:shortVersionString>
+            <title>0.9.9</title>
+            <pubDate>Fri, 01 Jan 2027 21:05:54 +0800</pubDate>
+            <sparkle:version>99</sparkle:version>
+            <sparkle:shortVersionString>0.9.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/yeahhe365/VoxHat-releases/releases/download/v0.9.8/VoxHat-0.9.8.dmg" length="161630886" type="application/octet-stream" sparkle:edSignature="+mLLjSb6pSZnOSqf+ws6rPXgAr1IDQDYIcbLmHRbHejxIwCD0dq7Uu8Rl/+ioKgif32TPXRRDP4QTwW/ObGpBg=="/>
+            <description><![CDATA[<h2>VoxHat 0.9.9</h2>
+<ul>
+<li>云端识别更新：豆包 Seed ASR 2.5 实时与文件 2.0、千问 Qwen-Audio 4 / 3.1、小米 MiMo V2.5、腾讯混元 hy-asr-3.0（TokenHub + 实时）、Gemini gemini-transcribe-1、Soniox stt-rt-v6、ElevenLabs Scribe v3。</li>
+<li>新增本人声纹过滤；实时字幕支持双语、系统翻译、导出、快捷键与液态玻璃视觉。</li>
+<li>内置本地推理组件（llama-server、MLX、MOSS），支持自定义 GGUF 模型导入。</li>
+<li>统一 API 密钥卡片与设置/菜单栏/HUD 界面细节。</li>
+</ul>]]></description>
+            <enclosure url="https://voxhat.com/downloads/v0.9.9/VoxHat-0.9.9.dmg" length="168455502" type="application/octet-stream" sparkle:edSignature="xjSJKQnB5W2Z6Xtc4O9JYgojueb0d18XlkoW6gXlFuziUgshu9fek9Yn6AElObbkOaoMhm92VgIs+jauXGtjBg=="/>
         </item>
     </channel>
 </rss>
